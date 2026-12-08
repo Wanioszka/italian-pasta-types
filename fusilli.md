@@ -1,4 +1,4 @@
-#Fusilli
+#FUSILLI
 
 Fusilli is one of the most iconic and widely recognized types of pasta. It is long, thin, and cylindrical in shape. Here are few details about fusilli:
 
